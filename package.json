@@ -1,0 +1,62 @@
+{
+  "name": "svg-kit",
+  "version": "1.0.0",
+  "description": "Animated pure-CSS SVG icons and loaders for FSCSS. uri() masks, built-in motion, minimal HTML",
+  "extension": "fscss",
+  "fscss_version": ">=1.2.7",
+  "blocked_methods": [],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fscss-ttr/svg-kit.fscss"
+  },
+  "bugs": {
+    "url": "https://github.com/fscss-ttr/svg-kit.fscss/issues"
+  },
+  "file": {
+    "usage": {
+      "directive": "svg-*",
+      "helpers": [
+        "svg-root(root:root)",
+        "svg-color(color)",
+        "svg-size(size)",
+        "svg-base(elem, size)",
+        "svg-circle(class)",
+        "svg-ring(class, sw)",
+        "svg-disc(class)",
+        "svg-square(class, r)",
+        "svg-check(class, sw)",
+        "svg-x(class, sw)",
+        "svg-plus(class, sw)",
+        "svg-arrow-right(class, sw)",
+        "svg-chevron-down(class, sw)",
+        "svg-star(class)",
+        "svg-heart(class)",
+        "svg-bolt(class)",
+        "svg-blob(class)",
+        "svg-arc(class, sw)",
+        "svg-spinner(class, sw)",
+        "svg-spokes(st, n)",
+        "svg-bars(st, n)",
+        "svg-dots(st, n)",
+        "svg-pack()"
+      ]
+    },
+    "modules": ["./svg-kit.fscss"],
+    "remote": "./svg-kit.fscss"
+  },
+  "author": { "name": "fscss-ttr" },
+  "keywords": [
+    "fscss",
+    "css",
+    "svg",
+    "uri",
+    "animations",
+    "mask-image",
+    "icons",
+    "shapes",
+    "array-driven",
+    "lightweight",
+    "utility"
+  ],
+  "license": "MIT"
+}
