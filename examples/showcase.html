@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>svg-kit demo</title>
+<script src="https://cdn.jsdelivr.net/npm/fscss@1.2.7/runtime.min.js" async></script>
+<style>
+@import((*) from "svg-kit.fscss")
+
+@svg-pack()
+@svg-spokes(.svg-spokes)
+@svg-bars(.svg-bars)
+@svg-dots(.svg-dots)
+
+body {
+  margin: 0;
+  padding: 24px;
+  background: #0d1117;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  align-items: center;
+}
+</style>
+</head>
+<body>
+
+<!-- shapes -->
+<span class="svg svg-circle"></span>
+<span class="svg svg-ring"></span>
+<span class="svg svg-disc"></span>
+<span class="svg svg-square"></span>
+<span class="svg svg-check"></span>
+<span class="svg svg-x"></span>
+<span class="svg svg-plus"></span>
+<span class="svg svg-arrow-right"></span>
+<span class="svg svg-chevron-down"></span>
+<span class="svg svg-star"></span>
+<span class="svg svg-heart"></span>
+<span class="svg svg-bolt"></span>
+<span class="svg svg-blob"></span>
+
+<!-- progress -->
+<span class="svg svg-arc"></span>
+<span class="svg svg-spinner"></span>
+
+<!-- spokes (8) -->
+<div class="svg-spokes">
+  <i class="svg-spoke-1"></i><i class="svg-spoke-2"></i><i class="svg-spoke-3"></i><i class="svg-spoke-4"></i>
+  <i class="svg-spoke-5"></i><i class="svg-spoke-6"></i><i class="svg-spoke-7"></i><i class="svg-spoke-8"></i>
+</div>
+
+<!-- bars (5) -->
+<div class="svg-bars">
+  <i class="svg-bar-1"></i><i class="svg-bar-2"></i><i class="svg-bar-3"></i><i class="svg-bar-4"></i><i class="svg-bar-5"></i>
+</div>
+
+<!-- dots (3) -->
+<div class="svg-dots">
+  <i class="svg-dot-1"></i><i class="svg-dot-2"></i><i class="svg-dot-3"></i>
+</div>
+
+</body>
+</html>
+
+
