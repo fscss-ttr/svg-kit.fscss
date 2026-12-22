@@ -7,6 +7,8 @@
 [![FSCSS](https://img.shields.io/badge/FSCSS-%E2%89%A51.2.7-333333?style=for-the-badge)](https://fscss.devtem.org)
 [![License](https://img.shields.io/badge/license-MIT-50CDAA?style=for-the-badge)](LICENSE)
 
+![svg-kit demo gif](./svg-kit.gif) 
+
 ## Description
 
 svg-kit turns empty HTML elements into animated icons, progress arcs and loaders. Shapes are written as SVG, encoded with `uri()` and applied as CSS masks, so color and size come from CSS variables. Each `@define` carries its own animation and keyframes, so you can use one shape alone or load the whole set with `@svg-pack()`.
