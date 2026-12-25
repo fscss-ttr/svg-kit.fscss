@@ -1,0 +1,158 @@
+    /* ── Import the whole svg-kit ── */
+    @import((*) from svg-kit)
+    @svg-pack()
+
+    /* ── Also bring in spokes / bars / dots ── */
+    @svg-spokes(.svg-spokes, 8)
+    @svg-bars(.svg-bars, 5)
+    @svg-dots(.svg-dots, 3)
+
+    /* ── Global tokens ── */
+    @svg-root()
+    :root {
+      --bg: #0b0c15;
+      --card: #141625;
+      --accent: #7c9cff;
+      --pink: #ff7eb9;
+      --mint: #5efce8;
+      --gold: #ffd166;
+      --purple: #c084fc;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      background: radial-gradient(ellipse at 30% 20%, #1a1c2e 0%, var(--bg) 60%);
+      color: #e2e8f0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      font-size: clamp(1.8rem, 5vw, 2.8rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      background: linear-gradient(135deg, #7c9cff, #ff7eb9, #5efce8);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 0.4rem;
+      text-align: center;
+    }
+
+    .subtitle {
+      color: #94a3b8;
+      font-size: 0.95rem;
+      margin-bottom: 2.5rem;
+      text-align: center;
+    }
+
+    /* ── Card grid ── */
+    .stage {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 1.25rem;
+      max-width: 820px;
+      width: 100%;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 1.25rem;
+      padding: 1.5rem 1rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.9rem;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 30px -8px rgba(124, 156, 255, 0.25);
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 0%, rgba(124,156,255,0.08), transparent 70%);
+      pointer-events: none;
+    }
+
+    .label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #64748b;
+      font-weight: 600;
+    }
+
+    /* ── Size / color overrides per card ── */
+    .big { --svg-size: 48px; }
+    .med { --svg-size: 36px; }
+
+    .c-blue  { --svg-color: #7c9cff; }
+    .c-pink  { --svg-color: #ff7eb9; }
+    .c-mint  { --svg-color: #5efce8; }
+    .c-gold  { --svg-color: #ffd166; }
+    .c-purple{ --svg-color: #c084fc; }
+    .c-coral { --svg-color: #ff6b6b; }
+
+    /* ── Special multi-element loaders ── */
+    .svg-spokes, .svg-bars, .svg-dots {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      height: 48px;
+    }
+
+    .svg-spokes {
+      position: relative;
+      width: 48px;
+      height: 48px;
+    }
+
+    .svg-spoke-1, .svg-spoke-2, .svg-spoke-3, .svg-spoke-4,
+    .svg-spoke-5, .svg-spoke-6, .svg-spoke-7, .svg-spoke-8 {
+      position: absolute;
+      width: 4px;
+      height: 14px;
+      background: var(--svg-color, #7c9cff);
+      border-radius: 2px;
+      top: 50%;
+      left: 50%;
+      transform-origin: center 18px;
+    }
+
+    /* ── Footer note ── */
+    .note {
+      margin-top: 2.5rem;
+      font-size: 0.8rem;
+      color: #475569;
+      text-align: center;
+      max-width: 420px;
+      line-height: 1.5;
+    }
+
+    .note code {
+      background: #1e2030;
+      padding: 0.15em 0.4em;
+      border-radius: 4px;
+      font-size: 0.85em;
+      color: #a5b4fc;
+    }
+
+
+    
+  
